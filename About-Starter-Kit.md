@@ -1,4 +1,4 @@
-## About React Native Starter Kit
+## Whats makes this react native starter kit the best out there
 
 This repository is a robust and comprehensive template designed to accelerate the development of mobile applications using React Native. This starter kit provides a solid foundation for building cross-platform apps with a focus on best practices, scalability, and ease of use.
 
